@@ -1,0 +1,75 @@
+media:
+  input: static/images/uploads
+  output: /images/uploads
+
+content:
+  - name: posts
+    label: 文章 (Posts)
+    type: collection
+    path: content/posts
+    format: yaml-frontmatter
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date, categories, draft]
+      primary: title
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: 标题
+        type: string
+        required: true
+      - name: date
+        label: 发布日期
+        type: date
+        options:
+          time: true
+      - name: draft
+        label: 草稿
+        type: boolean
+        default: false
+      - name: categories
+        label: 分类
+        type: select
+        options:
+          multiple: true
+          creatable: true
+          values:
+            - technical
+            - essay
+            - photograph
+            - B
+            - home
+      - name: tags
+        label: 标签
+        type: string
+        list: true
+      - name: aliases
+        label: 旧链接跳转
+        type: string
+        list: true
+        hidden: true
+      - name: body
+        label: 正文
+        type: rich-text
+        options:
+          format: markdown
+          switcher: true
+  - name: about
+    label: 关于页面 (About)
+    type: file
+    path: content/about.md
+    format: yaml-frontmatter
+    fields:
+      - name: title
+        label: 标题
+        type: string
+        required: true
+      - name: body
+        label: 正文
+        type: rich-text
+        options:
+          format: markdown
+          switcher: true
