@@ -20,4 +20,4 @@ http://www.iqiyi.com/a_19rrjwvku1.html
 
 # “人这一辈子不看EVA的话，那太可惜了。我被骗钱也是心甘情愿的”
 
-![fig1](http://www.itcoffees.com/blog/wp-content/uploads/2014/12/share_20090605_Thumb.jpg)
+![fig1](/images/uploads/2014/12/share_20090605_Thumb.jpg)
