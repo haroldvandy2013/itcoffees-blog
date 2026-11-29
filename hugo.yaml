@@ -21,6 +21,7 @@ markup:
 
 params:
   description: "IT咖啡馆"
+  headerBanner: "images/uploads/2024/11/cropped-47493635_p0.jpg"
   defaultTheme: auto
   ShowReadingTime: true
   ShowShareButtons: false
